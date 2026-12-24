@@ -1,0 +1,109 @@
+{
+ "root": "react-native/pydantic-ai",
+ "savedAt": "2026-12-24",
+ "pages": {
+  "/react-native/pydantic-ai/telemetry": [],
+  "/react-native/pydantic-ai/generative-ui": [
+   "/react-native/pydantic-ai/custom-look-and-feel/headless-ui",
+   "/react-native/pydantic-ai/generative-ui/state-rendering",
+   "/react-native/pydantic-ai/generative-ui/tool-based",
+   "/react-native/pydantic-ai/generative-ui/tool-rendering",
+   "/react-native/pydantic-ai/human-in-the-loop"
+  ],
+  "/react-native/pydantic-ai/frontend-tools": [
+   "/react-native/pydantic-ai/generative-ui/tool-based",
+   "/react-native/pydantic-ai/generative-ui/tool-rendering",
+   "/react-native/pydantic-ai/human-in-the-loop",
+   "/react-native/pydantic-ai/quickstart"
+  ],
+  "/react-native/pydantic-ai/build-with-agents": [],
+  "/react-native/pydantic-ai/multi-agent/subagents": [
+   "/react-native/pydantic-ai/shared-state",
+   "/react-native/pydantic-ai/shared-state/streaming"
+  ],
+  "/react-native/pydantic-ai": [
+   "/react-native/pydantic-ai/backend/copilot-runtime",
+   "/react-native/pydantic-ai/build-with-agents",
+   "/react-native/pydantic-ai/cli"
+  ],
+  "/react-native/pydantic-ai/community-frameworks": [],
+  "/react-native/pydantic-ai/multimodal-attachments": [],
+  "/react-native/pydantic-ai/custom-look-and-feel/markdown": [
+   "/react-native/pydantic-ai/generative-ui/tool-rendering",
+   "/react-native/pydantic-ai/quickstart"
+  ],
+  "/react-native/pydantic-ai/prebuilt-components": [
+   "/react-native/pydantic-ai/custom-look-and-feel/headless-ui",
+   "/react-native/pydantic-ai/human-in-the-loop/useInterrupt",
+   "/react-native/pydantic-ai/multimodal-attachments",
+   "/react-native/pydantic-ai/quickstart"
+  ],
+  "/react-native/pydantic-ai/generative-ui/tool-based": [
+   "/react-native/pydantic-ai/custom-look-and-feel/headless-ui",
+   "/react-native/pydantic-ai/generative-ui/tool-rendering",
+   "/react-native/pydantic-ai/human-in-the-loop"
+  ],
+  "/react-native/pydantic-ai/custom-look-and-feel/headless-ui": [
+   "/react-native/pydantic-ai/custom-look-and-feel/markdown",
+   "/react-native/pydantic-ai/generative-ui/tool-rendering",
+   "/react-native/pydantic-ai/human-in-the-loop/headless",
+   "/react-native/pydantic-ai/prebuilt-components",
+   "/react-native/pydantic-ai/programmatic-control",
+   "/react-native/pydantic-ai/quickstart"
+  ],
+  "/react-native/pydantic-ai/generative-ui/tool-rendering": [
+   "/react-native/pydantic-ai/custom-look-and-feel/headless-ui",
+   "/react-native/pydantic-ai/frontend-tools"
+  ],
+  "/react-native/pydantic-ai/shared-state/agent-readonly": [
+   "/react-native/pydantic-ai/shared-state",
+   "/react-native/pydantic-ai/shared-state/streaming"
+  ],
+  "/react-native/pydantic-ai/shared-state": [
+   "/react-native/pydantic-ai/programmatic-control",
+   "/react-native/pydantic-ai/shared-state/agent-readonly",
+   "/react-native/pydantic-ai/shared-state/rendering-in-app",
+   "/react-native/pydantic-ai/shared-state/streaming"
+  ],
+  "/react-native/pydantic-ai/human-in-the-loop": [
+   "/react-native/pydantic-ai/custom-look-and-feel/headless-ui",
+   "/react-native/pydantic-ai/human-in-the-loop/headless",
+   "/react-native/pydantic-ai/human-in-the-loop/useInterrupt"
+  ],
+  "/react-native/pydantic-ai/human-in-the-loop/useInterrupt": [
+   "/react-native/pydantic-ai/human-in-the-loop"
+  ],
+  "/react-native/pydantic-ai/shared-state/rendering-in-app": [
+   "/react-native/pydantic-ai/shared-state",
+   "/react-native/pydantic-ai/shared-state/agent-readonly",
+   "/react-native/pydantic-ai/shared-state/streaming"
+  ],
+  "/react-native/pydantic-ai/human-in-the-loop/governed-actions": [
+   "/react-native/pydantic-ai/custom-look-and-feel/headless-ui",
+   "/react-native/pydantic-ai/frontend-tools",
+   "/react-native/pydantic-ai/human-in-the-loop",
+   "/react-native/pydantic-ai/human-in-the-loop/useInterrupt"
+  ],
+  "/react-native/pydantic-ai/vs-code-extension": [
+   "/react-native/pydantic-ai/troubleshooting/event-inspector"
+  ],
+  "/react-native/pydantic-ai/human-in-the-loop/headless": [
+   "/react-native/pydantic-ai/human-in-the-loop",
+   "/react-native/pydantic-ai/human-in-the-loop/useInterrupt"
+  ],
+  "/react-native/pydantic-ai/programmatic-control": [
+   "/react-native/pydantic-ai/custom-look-and-feel/headless-ui",
+   "/react-native/pydantic-ai/frontend-tools",
+   "/react-native/pydantic-ai/human-in-the-loop"
+  ],
+  "/react-native/pydantic-ai/runtime-server-adapter": [
+   "/react-native/pydantic-ai/intelligence/quickstart"
+  ],
+  "/react-native/pydantic-ai/quickstart": [
+   "/react-native/pydantic-ai/backend/copilot-runtime",
+   "/react-native/pydantic-ai/build-with-agents",
+   "/react-native/pydantic-ai/cli"
+  ],
+  "/react-native/pydantic-ai/multi-agent-flows": []
+ }
+}

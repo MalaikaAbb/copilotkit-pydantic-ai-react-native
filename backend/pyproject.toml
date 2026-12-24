@@ -1,0 +1,13 @@
+[project]
+name = "agent"
+version = "0.1.0"
+requires-python = ">=3.12"
+# ADDED: no React Native page gives a Python install command. Same requirement as the Pydantic AI React
+# quickstart (`uv add 'pydantic-ai-slim[ag-ui,openai]>=2,<3' 'starlette>=0.46.2' uvicorn`), plus python-dotenv,
+# which the Tool Call Rendering agent imports.
+dependencies = [
+    "pydantic-ai-slim[ag-ui,openai]>=2,<3",
+    "starlette>=0.46.2",
+    "uvicorn",
+    "python-dotenv",
+]

@@ -1,0 +1,319 @@
+{
+ "framework": "Pydantic AI",
+ "ui": "react-native",
+ "repo": "pydantic-ai-react-native",
+ "docBase": "https://docs.copilotkit.ai/react-native/pydantic-ai/",
+ "versions": {
+  "@copilotkit/react-native": "^1.93.1",
+  "@copilotkit/runtime": "^1.93.1",
+  "@ag-ui/client": "^1.0.7",
+  "react-native": "0.88.1",
+  "react": "19.3.0",
+  "pydantic-ai-slim": "2.84.0",
+  "starlette": "1.11.2",
+  "@babel/core": "7.29.13"
+ },
+ "testedContext": {
+  "os": "Ubuntu (GitHub Actions runner, Android emulator)",
+  "packageManager": "npm (CI Node)"
+ },
+ "pages": [
+  {
+   "id": "quickstart",
+   "label": "Quickstart",
+   "kind": "quickstart",
+   "group": null,
+   "child": false,
+   "docPath": "quickstart",
+   "reachable": "in-content",
+   "status": "⚠️",
+   "findings": [
+    1
+   ],
+   "notes": [
+    "Issue: works, but server.ts sets up the built-in agent; no Pydantic AI agent is connected (team QA doc).",
+    "The sidebar entry is the section root, /react-native/pydantic-ai, which serves the same page."
+   ],
+   "links": []
+  },
+  {
+   "id": "prebuilt-components",
+   "label": "Prebuilt Components",
+   "kind": "guide",
+   "group": "Chat",
+   "child": false,
+   "docPath": "prebuilt-components",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "markdown",
+   "label": "Markdown Rendering",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": false,
+   "docPath": "custom-look-and-feel/markdown",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "headless-ui",
+   "label": "Headless UI",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": false,
+   "docPath": "custom-look-and-feel/headless-ui",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "multimodal",
+   "label": "Multimodal Attachments",
+   "kind": "guide",
+   "group": "Chat",
+   "child": false,
+   "docPath": "multimodal-attachments",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "frontend-tools",
+   "label": "Frontend Tools",
+   "kind": "guide",
+   "group": "Basics",
+   "child": false,
+   "docPath": "frontend-tools",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "Note: system prompt names render_bar_chart, which is not defined on the page (team QA doc)."
+   ],
+   "links": []
+  },
+  {
+   "id": "tool-based",
+   "label": "Components as Tools",
+   "kind": "guide",
+   "group": "Controlled",
+   "child": false,
+   "docPath": "generative-ui/tool-based",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "tool-rendering",
+   "label": "Tool Call Rendering",
+   "kind": "guide",
+   "group": "Controlled",
+   "child": false,
+   "docPath": "generative-ui/tool-rendering",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "Note: the agent imports a `tools` package the page never shows; stand-in in backend/tools/."
+   ],
+   "links": []
+  },
+  {
+   "id": "shared-state",
+   "label": "Shared State",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": false,
+   "docPath": "shared-state",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "rendering-in-app",
+   "label": "Render agent state in your app",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": false,
+   "docPath": "shared-state/rendering-in-app",
+   "reachable": "sidebar",
+   "status": "⚠️",
+   "findings": [
+    12
+   ],
+   "notes": [
+    "Issue: state renders, but the agent does not answer according to the state set (team QA doc)."
+   ],
+   "links": []
+  },
+  {
+   "id": "agent-readonly",
+   "label": "Agent Read-Only Context",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": false,
+   "docPath": "shared-state/agent-readonly",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    3
+   ],
+   "notes": [
+    "Issue: not working (team QA doc): the page's agent only reads a \"colleagues\" entry the page's app never shares."
+   ],
+   "links": []
+  },
+  {
+   "id": "human-in-the-loop",
+   "label": "HITL Overview",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": false,
+   "docPath": "human-in-the-loop",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "use-interrupt",
+   "label": "Pausing the Agent for Input",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": false,
+   "docPath": "human-in-the-loop/useInterrupt",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "headless-interrupts",
+   "label": "Headless Interrupts",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": false,
+   "docPath": "human-in-the-loop/headless",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    4
+   ],
+   "notes": [
+    "Issue: not working (team QA doc)."
+   ],
+   "links": []
+  },
+  {
+   "id": "governed-actions",
+   "label": "Governed Action Approval UI",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": false,
+   "docPath": "human-in-the-loop/governed-actions",
+   "reachable": "sidebar",
+   "status": "⚠️",
+   "findings": [
+    13
+   ],
+   "notes": [
+    "Issue: works for HITL, but the interrupt backend is LangChain Python (team QA doc)."
+   ],
+   "links": []
+  },
+  {
+   "id": "multi-agent-flows",
+   "label": "Multi-Agent Flows",
+   "kind": "guide",
+   "group": "Agent capabilities",
+   "child": false,
+   "docPath": "multi-agent-flows",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    17
+   ],
+   "notes": [
+    "Issue: the page's only snippet uses the web `CopilotKit` provider, which @copilotkit/react-native does not export. Not covered by the team QA doc."
+   ],
+   "links": []
+  },
+  {
+   "id": "subagents",
+   "label": "Sub-agents",
+   "kind": "guide",
+   "group": "Agent capabilities",
+   "child": false,
+   "docPath": "multi-agent/subagents",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    2
+   ],
+   "notes": [
+    "Issue: no React Native frontend for the delegation log (team QA doc)."
+   ],
+   "links": []
+  },
+  {
+   "id": "programmatic-control",
+   "label": "Programmatic Control",
+   "kind": "guide",
+   "group": "Chat",
+   "child": false,
+   "docPath": "programmatic-control",
+   "reachable": "in-content",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "Linked from Headless UI, Shared State and Headless Interrupts."
+   ],
+   "links": []
+  },
+  {
+   "id": "vs-code-extension",
+   "label": "VS Code Extension",
+   "kind": "guide",
+   "group": "Debugging",
+   "child": false,
+   "docPath": "vs-code-extension",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "excluded": "Backend section of the docs sidebar: out of scope (QA-RULES §9)"
+  },
+  {
+   "id": "runtime-server-adapter",
+   "label": "Deploy to any runtime",
+   "kind": "guide",
+   "group": "Runtime",
+   "child": false,
+   "docPath": "runtime-server-adapter",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "excluded": "Backend section of the docs sidebar: out of scope (QA-RULES §9)"
+  }
+ ]
+}
