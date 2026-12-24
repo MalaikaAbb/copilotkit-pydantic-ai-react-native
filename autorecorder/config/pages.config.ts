@@ -76,7 +76,7 @@ export const PAGES = definePages([
       { filePath: 'MyCopilotApp/pages/tool-based/src/ChatScreen.tsx', startLine: 1, endLine: 14 },
       { filePath: 'backend/chart_agent.py', startLine: 1, endLine: 20 },
     ],
-    prompt: 'Show me a bar chart of quarterly sales.',
+    prompt: 'Show me a bar chart of quarterly sales. Use sample numbers for Q1 to Q4.',
   },
   {
     id: 'tool-rendering', name: 'Tool Call Rendering', videoName: 'ToolCallRendering',

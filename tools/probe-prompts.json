@@ -55,8 +55,9 @@
   "expect": "Current filter: open"
  },
  "tool-based": {
-  "prompt": "Show me a bar chart of quarterly sales",
-  "tap": "↑"
+  "prompt": "Show me a bar chart of quarterly sales. Use sample numbers for Q1 to Q4.",
+  "tap": "↑",
+  "expect": "Q2"
  },
  "tool-rendering": {
   "prompt": "What is the weather in San Francisco?",
@@ -103,7 +104,7 @@
  "agent-readonly": {
   "prompt": "What is my name?",
   "tap": "↑",
-  "expect": "Alex"
+  "expect": "is Alex"
  },
  "human-in-the-loop": {
   "prompt": "Book a meeting with Alex about the launch.",
