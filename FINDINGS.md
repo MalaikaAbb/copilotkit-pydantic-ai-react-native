@@ -18,10 +18,6 @@ Stack: `@copilotkit/react-native` ^1.93.1, `@copilotkit/runtime` ^1.93.1, `@ag-u
 - **Doc:** the agent's only tool returns the entry whose description is `"The current user's colleagues"`; `ProfileScreen` shares the user's name, timezone and recent activity, never colleagues.
 - **Result:** asked "What is my name?", the agent calls `colleagues`, gets `[]`, and says it does not know the name.
 
-### [Headless Interrupts](https://docs.copilotkit.ai/react-native/pydantic-ai/human-in-the-loop/headless)
-
-**#4** Marked not working in the team QA doc.
-
 ### [Multi-Agent Flows](https://docs.copilotkit.ai/react-native/pydantic-ai/multi-agent-flows)
 
 **#17** The page's only snippet is React web code.
@@ -54,3 +50,4 @@ Stack: `@copilotkit/react-native` ^1.93.1, `@copilotkit/runtime` ^1.93.1, `@ag-u
 - **#14** A fresh install resolves `@babel/core` 7.29.16, which crashes replies rendered with `@copilotkit/react-native/components` (`[Worklets] Tried to synchronously call a Remote Function`); pinned to 7.29.13 in the harness (carried over from the reference harness).
 - **#15** Dead link: Shared State, Render agent state in your app, Agent Read-Only Context and Sub-agents link to `/react-native/pydantic-ai/shared-state/streaming`, which does not exist for Pydantic AI (redirects to Shared State). Generative UI's overview links `generative-ui/state-rendering`, which likewise redirects.
 - **#16** Guide pages set `runtimeUrl = "http://localhost:8200/api/copilotkit"`; on the Android emulator `localhost` is the device (the quickstart's comment points to `10.0.2.2`).
+- **#18** Intermittent crash in the rendered chat from `/components` (seen once, on Components as Tools): red screen from `react-native-enriched-markdown` 1.2.0, "Attempt to read from field 'int android.view.ViewGroup$LayoutParams.width' on a null object reference". The same page passes on other runs.

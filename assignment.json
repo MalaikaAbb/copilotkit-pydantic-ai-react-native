@@ -114,7 +114,13 @@
    "status": "✅",
    "findings": [],
    "notes": [],
-   "links": []
+   "links": [],
+   "unpredictable": [
+    {
+     "date": "2026-12-24",
+     "result": "1 of 2 probe runs: the app crashed in react-native-enriched-markdown before the chart showed; the other run rendered the chart"
+    }
+   ]
   },
   {
    "id": "tool-rendering",
@@ -212,12 +218,10 @@
    "child": false,
    "docPath": "human-in-the-loop/headless",
    "reachable": "sidebar",
-   "status": "❌",
-   "findings": [
-    4
-   ],
+   "status": "✅",
+   "findings": [],
    "notes": [
-    "Issue: not working (team QA doc)."
+    "Now working: passed two CI probes on 2026-12-24 (runs 51532474371, 51536298062); the team QA doc had ❌."
    ],
    "links": []
   },
