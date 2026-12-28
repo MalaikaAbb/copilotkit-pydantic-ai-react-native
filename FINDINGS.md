@@ -2,7 +2,7 @@
 
 Open doc defects for https://docs.copilotkit.ai/react-native/pydantic-ai, found by following each page verbatim in this harness. Page statuses and the reasons for ⚠️/❌ follow the team QA doc (Guides (React Native) table, Pydantic AI); each is checked with the CI probe on an Android emulator (`mode=probe`, 2 runs for a failing page).
 
-Stack: `@copilotkit/react-native` ^1.93.2, `@copilotkit/runtime` ^1.93.2, `@ag-ui/client` ^1.0.8 (CI installs the latest), React Native 0.88.1 (React Native CLI), React 19.3.0, Expo ~58.0, `react-native-streamdown` ^0.3.0, `react-native-worklets` ^0.15.0, `@babel/core` 7.29.13 (pinned, see #14) · `pydantic-ai-slim[ag-ui,openai]` 2.84.0, `ag-ui-protocol` 1.0.0, Starlette 1.11.2 · Python 3.13 in CI · Android emulator (x86_64) · docs snapshot 2026-12-24.
+Stack: `@copilotkit/react-native` ^1.93.2, `@copilotkit/runtime` ^1.93.2, `@ag-ui/client` ^1.0.8 (CI installs the latest), React Native 0.88.1 (React Native CLI), React 19.3.0, Expo ~58.0, `react-native-streamdown` ^0.3.0, `react-native-worklets` ~0.14.3, `@babel/core` 7.29.13 (pinned, see #14) · `pydantic-ai-slim[ag-ui,openai]` 2.84.0, `ag-ui-protocol` 1.0.0, Starlette 1.11.2 · Python 3.13 in CI · Android emulator (x86_64) · docs snapshot 2026-12-24.
 
 ## Dev blockers
 
