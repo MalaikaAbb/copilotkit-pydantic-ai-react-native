@@ -6,10 +6,10 @@
  "versions": {
   "@copilotkit/react-native": "^1.93.2",
   "@copilotkit/runtime": "^1.93.2",
-  "@ag-ui/client": "^1.0.8",
+  "@ag-ui/client": "^1.0.9",
   "react-native": "0.88.1",
   "react": "19.3.0",
-  "pydantic-ai-slim": "2.84.0",
+  "pydantic-ai-slim": "2.85.0",
   "starlette": "1.11.2",
   "@babel/core": "7.29.13"
  },
